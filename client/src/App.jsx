@@ -2,7 +2,7 @@ import Navbar from "./components/Navbar";
 import { Routes, Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import Movies from "./pages/Movies";
-import MoviesDetails from "./pages/MovieDetails";
+import MovieDetails from "./pages/MovieDetails";
 import SeatLayout from "./pages/SeatLayout";
 import MyBooking from "./pages/MyBooking";
 import Favorite from "./pages/Favorite";
@@ -16,20 +16,20 @@ import Dashboard from "./pages/admin/Dashboard";
 import { useAppContext } from "./context/AppContext";
 import { SignIn } from "@clerk/clerk-react";
 import Loading from "./components/Loading";
-// import Background from "./components/BackGround";
+import Background from "./components/Background";
 
 const App = () => {
   const isAdminRoute = useLocation().pathname.startsWith("/admin");
   const { user } = useAppContext();
   return (
     <>
-      {/* <Background /> */}
+      <Background />
       <Toaster />
       {!isAdminRoute && <Navbar />}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/movies" element={<Movies />} />
-        <Route path="/movies/:id" element={<MoviesDetails />} />
+        <Route path="/movies/:id" element={<MovieDetails />} />
         <Route path="/movies/:id/:date" element={<SeatLayout />} />
         <Route path="/my-bookings" element={<MyBooking />} />
         <Route path="/loading/:nextUrl" element={<Loading />} />
