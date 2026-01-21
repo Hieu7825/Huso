@@ -147,3 +147,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Video Demo
 
 [Demo Huso](https://drive.google.com/file/d/1b91vTkNpEg_vUcUiNqxJRaFhwHOiCEcM/view?usp=sharing)
+
+## Live demo available at
+
+https://huso.vercel.app/
