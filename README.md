@@ -146,6 +146,16 @@ Lưu trữ thông tin đặt vé, trạng thái thanh toán từ cổng thanh to
 
 ---
 
+## 📸 Giao Diện Ứng Dụng (Screenshots)
+
+### Trang chủ (Homepage)
+![Giao diện trang chủ](docs/homepage.png)
+
+### Trang chi tiết phim (Movie Details)
+![Giao diện trang chi tiết phim](docs/moviedetails.png)
+
+---
+
 ## 🛡️ Biện Pháp Bảo Mật & Tối Ưu
 
 *   **Xác thực phân tầng**: Sử dụng Clerk SDK để bảo mật luồng đăng nhập phía Frontend và xác thực mã thông báo (token verification) phía Backend bằng Middleware.
