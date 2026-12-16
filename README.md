@@ -40,7 +40,7 @@ Main collections: `User` (synced from Clerk), `Movie` (from TMDB), `Show` (time,
 
 ## Getting started
 
-Requirements: Node.js 20+, a MongoDB database, and Clerk, Stripe, Inngest and TMDB accounts (free tiers work).
+Requirements: Node.js 22+, a MongoDB database, and Clerk, Stripe, Inngest and TMDB accounts (free tiers work).
 
 ```bash
 git clone https://github.com/Hieu7825/Huso
@@ -59,6 +59,15 @@ cp .env.example .env
 npm install
 npm run dev               # http://localhost:5173
 ```
+
+## Tests
+
+```bash
+cd client && npm test   # Vitest
+cd server && npm test   # Node's built-in test runner
+```
+
+GitHub Actions runs lint, tests and the production build on every push and pull request.
 
 ## Screenshots
 
