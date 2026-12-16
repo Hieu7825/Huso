@@ -11,7 +11,6 @@ import {
   CalendarIcon,
 } from "lucide-react";
 import Loading from "../../components/Loading";
-import { dummyDashboardData } from "../../assets/assets";
 import Title from "../../components/admin/Title";
 import BlurCircle from "../../components/BlurCircle";
 import { StarIcon } from "@heroicons/react/24/solid";

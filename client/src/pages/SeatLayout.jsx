@@ -1,9 +1,8 @@
 import React, { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
 import Loading from "../components/Loading";
-import { dummyShowsData, dummyDateTimeData, assets } from "../assets/assets";
+import { assets } from "../assets/assets";
 import { ArrowRight, Clock } from "lucide-react";
 import isoTimeFormat from "../lib/isoTimeFormat";
 import BlurCircle from "../components/BlurCircle";
@@ -23,7 +22,6 @@ const SeatLayout = () => {
   const [selectedTime, setSelectedTime] = useState(null);
   const [show, setShow] = useState(null);
   const [occupiedSeats, setOccupiedSeats] = useState([]);
-  const navigate = useNavigate();
   const { axios, getToken, user } = useAppContext();
 
   const getShow = async () => {
